@@ -4,14 +4,6 @@ Este proyecto se basa en el modelo SLEUTH: http://www.ncgia.ucsb.edu/projects/gi
 
 La simulación del crecimiento urbano se basa en los aspectos:
 
-#  Entrada de datos.
-## Slope / Pendiente
-Se trata del nivel de elevación del terreno.
-
-
-![](http://www.ncgia.ucsb.edu/projects/gig/About/abImages/in_slope.gif)
-
-**Idea: Podríamos implementar una breed de células especifica para representar los valores de altitud. (ver _breed_ en la documentación de Netlog)**
 
 ## Land Use / Uso de tierra.
 Se refiere a las diferentes clasificaciones en las que puede caer una área de terreno. Las cuales según [este documento de J. Anderson](https://pubs.usgs.gov/pp/0964/report.pdf) son:
