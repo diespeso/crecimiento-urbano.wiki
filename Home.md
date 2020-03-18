@@ -4,7 +4,7 @@ Este proyecto se basa en el modelo SLEUTH: http://www.ncgia.ucsb.edu/projects/gi
 
 La simulación del crecimiento urbano se basa en los aspectos:
 
-## Entrada de datos
+## [Entrada de datos](https://github.com/diespeso/crecimiento-urbano/wiki/Entrada-de-datos)
 
 ## Land Use / Uso de tierra.
 Se refiere a las diferentes clasificaciones en las que puede caer una área de terreno. Las cuales según [este documento de J. Anderson](https://pubs.usgs.gov/pp/0964/report.pdf) son:
