@@ -29,6 +29,18 @@ Son zonas donde no es posible poblar o resulta menos probable que se presente un
 
 ![](http://www.ncgia.ucsb.edu/projects/gig/About/abImages/in_excluded.gif)
 
-## Transportation.
+## Urban / Urbanización.
+Es la capa más importante del modelo. Se trata de una clasificación binaria entre no urbanizado y urbanizado.
 
+![](http://www.ncgia.ucsb.edu/projects/gig/About/abImages/in_urban.gif)
+
+## Transportation / Transporte.
+En la simulación del modelo, las rutas de transporte tienden a atraer el desarrollo urbano cercas de ellas. 
+El alto crecimiento urbano en una zona puede provocar la aparición de una nueva ruta de transporte / urbanización.
+
+![](http://www.ncgia.ucsb.edu/projects/gig/About/abImages/in_road.gif)
+
+## Hillshade / Azimuth.
+En el modelo SLEUTH original esta capa sirve para dar contexto espacial a los datos.
+Es un mapa de profundidad del terreno, parecido a SLOPE.
 
