@@ -44,3 +44,5 @@ El alto crecimiento urbano en una zona puede provocar la aparición de una nueva
 En el modelo SLEUTH original esta capa sirve para dar contexto espacial a los datos.
 Es un mapa de profundidad del terreno, parecido a SLOPE.
 
+![](http://www.ncgia.ucsb.edu/projects/gig/About/abImages/in_hillshade.gif)
+
