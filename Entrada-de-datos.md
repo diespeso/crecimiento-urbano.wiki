@@ -16,6 +16,10 @@ los tipos más importantes son (sólo se enlistarán los relevantes al proyecto)
 
 En el modelo original cada tipo de terreno se muestra con un color en escala de grises diferente, con valores del 0 al 100.
 
+[Documento](https://pubs.usgs.gov/pp/0964/report.pdf)
+de clasificación de uso de suelo de SLEUTH.
+
+![](http://www.ncgia.ucsb.edu/projects/gig/About/abImages/in_landUse.gif)
 
 ## Excluded / Zonas de exclusión.
 Son zonas donde no es posible poblar o resulta menos probable que se presente un asentamiento, en el modelo original de Sleuth se define con colores en la escala de grises, con valores de 0 a 100. Para el caso particular de Tijuana nuestras zonas de exclusión son:
