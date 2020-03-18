@@ -5,3 +5,16 @@ Se trata del nivel de elevación del terreno.
 ![](http://www.ncgia.ucsb.edu/projects/gig/About/abImages/in_slope.gif)
 
 **Idea: Podríamos implementar una breed de células especifica para representar los valores de altitud. (ver _breed_ en la documentación de Netlog)**
+
+
+## Excluded / Zonas de exclusión.
+Son zonas donde no es posible poblar o resulta menos probable que se presente un asentamiento, en el modelo original de Sleuth se define con colores en la escala de grises, con valores de 0 a 100. Para el caso particular de Tijuana nuestras zonas de exclusión son:
+* El mar.
+* La frontera con EUA.
+* Un radio razonable fuera de la ciudad.
+
+![](http://www.ncgia.ucsb.edu/projects/gig/About/abImages/in_excluded.gif)
+
+## Transportation.
+
+
