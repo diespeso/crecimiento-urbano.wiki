@@ -5,5 +5,5 @@
     * [Excluded / Zonas de exclusión](https://github.com/diespeso/crecimiento-urbano/wiki/Entrada-de-datos#excluded--zonas-de-exclusi%C3%B3n)
     * [Urban / Urbanización](https://github.com/diespeso/crecimiento-urbano/wiki/Entrada-de-datos#urban--urbanizaci%C3%B3n)
     * [Transportation / Transportación](https://github.com/diespeso/crecimiento-urbano/wiki/Entrada-de-datos#transportation--transporte)
-    * [Hillshade / Azimuth]()
+    * [Hillshade / Azimuth](https://github.com/diespeso/crecimiento-urbano/wiki/Entrada-de-datos#hillshade--azimuth)
   * [Coeficientes de crecimiento.]()
