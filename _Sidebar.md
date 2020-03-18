@@ -1,3 +1,6 @@
 * [Proyecto](https://github.com/diespeso/crecimiento-urbano/wiki/Home)
-  * [Datos de entrada.](https://github.com/diespeso/crecimiento-urbano/wiki/Entrada-de-datos)
+  * [Entrada de datos.](https://github.com/diespeso/crecimiento-urbano/wiki/Entrada-de-datos)
+    * [Slope / ]()
+    * [Land Use / Uso de tierra] ()
+    * [Excluded / Zonas de exclusión]()
   * [Coeficientes de crecimiento.]()
