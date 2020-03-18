@@ -2,5 +2,6 @@
   * [Entrada de datos.](https://github.com/diespeso/crecimiento-urbano/wiki/Entrada-de-datos)
     * [Slope / Pendiente](https://github.com/diespeso/crecimiento-urbano/wiki/Entrada-de-datos#slope--pendiente)
     * [Land Use / Uso de tierra] ()
-    * [Excluded / Zonas de exclusión]()
+    * [Excluded / Zonas de exclusión](https://github.com/diespeso/crecimiento-urbano/wiki/Entrada-de-datos#excluded--zonas-de-exclusi%C3%B3n)
+    * [Transportation / Transportación]()
   * [Coeficientes de crecimiento.]()
