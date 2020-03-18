@@ -1,4 +1,3 @@
-# Entrada de datos
 ## Slope / Pendiente
 Se trata del nivel de elevación del terreno.
 
