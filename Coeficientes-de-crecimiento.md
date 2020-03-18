@@ -1,0 +1,1 @@
+[Coeficientes en SLEUTH](http://www.ncgia.ucsb.edu/projects/gig/About/gwCoef.htm)
