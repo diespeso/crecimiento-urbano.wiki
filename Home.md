@@ -8,4 +8,4 @@ La simulación del crecimiento urbano se basa en los aspectos:
 
 ## [Coeficientes de crecimiento](https://github.com/diespeso/crecimiento-urbano/wiki/Coeficientes-de-crecimiento)
 
-## [No implementación de Land Use de SLEUTH](https://github.com/diespeso/crecimiento-urbano/wiki/Coeficientes-de-crecimiento)
+## [No implementación de Land Use](https://github.com/diespeso/crecimiento-urbano/wiki/No-implementaci%C3%B3n-de-Land-use)
