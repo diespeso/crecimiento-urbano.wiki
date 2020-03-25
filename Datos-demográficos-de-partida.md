@@ -3,6 +3,9 @@ Nos basamos en [esta página](http://www.conapo.gob.mx/work/models/CONAPO/Mapa_I
 
 Los datos se tomaron desde el año 2000 hasta 2019.
 
+## [Documento de hojas de cálculo](https://docs.google.com/spreadsheets/d/1-rL1PBowDFifR_8FLru0ZQLI9uXgD1bhNv-Wh_s_HU8/edit?usp=sharing)
+
+
 ## Tasa de natalidad
 
 ### Tabla de tasa de natalidad
