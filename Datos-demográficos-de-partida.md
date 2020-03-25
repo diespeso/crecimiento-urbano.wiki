@@ -1,7 +1,9 @@
 # Base
 Nos basamos en [esta página](http://www.conapo.gob.mx/work/models/CONAPO/Mapa_Ind_Dem18/index.html), que tiene estadísticas oficiales de natalidad, mortalida, inmigración y emigración del Estado.
 
-Los datos se tomaron desde el año 2000 hasta 2019.
+Los datos para la regresión lineal se tomaron desde el año 2000 hasta 2019, 20 años.
+
+Los datos que se predijieron van desde el año 2020 hasta 2050, es decir, 30 años.
 
 ## [Documento de hojas de cálculo](https://docs.google.com/spreadsheets/d/1-rL1PBowDFifR_8FLru0ZQLI9uXgD1bhNv-Wh_s_HU8/edit?usp=sharing)
 
