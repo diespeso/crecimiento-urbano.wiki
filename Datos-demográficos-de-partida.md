@@ -24,5 +24,12 @@ Se aplicó regresión lineal por mínimos cuadrados, dando como resultado la rec
 ### Gráfica de predicción de comportamiento de la tasa de natalidad.
 ![](https://i.imgur.com/gkVpXpI.jpg)
 
+## Tasa de mortalidad
+
+### Tabla tasa de natalidad
+
+### Gráfica 
+
+
 
 
