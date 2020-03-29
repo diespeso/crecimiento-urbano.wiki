@@ -24,12 +24,32 @@ Se aplicó regresión lineal por mínimos cuadrados, dando como resultado la rec
 ### Gráfica de predicción de comportamiento de la tasa de natalidad.
 ![](https://i.imgur.com/gkVpXpI.jpg)
 
-## Tasa de mortalidad
+## Tasa de mortalidad.
 
-### Tabla tasa de natalidad
+### Tabla de tasa de mortalidad.
+![](https://i.imgur.com/nkYtjKj.jpg)
+### Gráfica de tasa de mortalidad.
+![](https://i.imgur.com/TE67lxt.jpg)
 
-### Gráfica 
+Se aplicó regresión lineal por mínimos cuadrados, dando como resultado la recta de ajuste:
 
+![](https://i.imgur.com/y6l8ktX.jpg)
 
+### Tabla de predicción de comportamiento de la tasa de mortalidad.
+![](https://i.imgur.com/hd0GL95.jpg)
+### Gráfica de predicción de comportamiento de la tasa de mortalidad.
+![](https://i.imgur.com/o5zoc2f.jpg)
 
+## Tasa de inmigración
 
+### Tabla de tasa de inmigración.
+
+### Gráfica de tasa de inmigración.
+
+Se aplicó regresión lineal por mínimos cuadrados, dando como resultado la recta de ajuste:
+
+![]()
+
+### Tabla de predicción de comportamiento de la tasa de inmigración.
+
+### Gráfica de predicción de comportamiento de la tasa de inmigración.
