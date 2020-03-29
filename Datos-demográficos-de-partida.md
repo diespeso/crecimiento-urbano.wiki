@@ -43,13 +43,16 @@ Se aplicó regresión lineal por mínimos cuadrados, dando como resultado la rec
 ## Tasa de inmigración
 
 ### Tabla de tasa de inmigración.
-
+![](https://i.imgur.com/kujaXVT.png)
 ### Gráfica de tasa de inmigración.
+![](https://i.imgur.com/mUDRzkU.jpg)
 
 Se aplicó regresión lineal por mínimos cuadrados, dando como resultado la recta de ajuste:
 
-![]()
+![](https://i.imgur.com/WCyx9sM.jpg)
+
 
 ### Tabla de predicción de comportamiento de la tasa de inmigración.
-
+![](https://i.imgur.com/qP9agEx.jpg)
 ### Gráfica de predicción de comportamiento de la tasa de inmigración.
+![](https://i.imgur.com/NdU30nc.jpg)
