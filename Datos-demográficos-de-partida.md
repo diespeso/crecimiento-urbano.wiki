@@ -56,3 +56,23 @@ Se aplicó regresión lineal por mínimos cuadrados, dando como resultado la rec
 ![](https://i.imgur.com/qP9agEx.jpg)
 ### Gráfica de predicción de comportamiento de la tasa de inmigración.
 ![](https://i.imgur.com/NdU30nc.jpg)
+
+## Tasa de emigración
+
+### Tabla de tasa de emigración
+![](https://i.imgur.com/bFIee19.png)
+
+### Gráfica de tasa de emigración
+![](https://i.imgur.com/ozR7XCn.png)
+
+
+Se aplicó regresión lineal por mínimos cuadrados, dando como resultado la recta de ajuste:
+
+![](https://i.imgur.com/qIW240c.png)
+
+
+### Tabla de predicción de comportamiento de la tasa de emigración.
+![](https://i.imgur.com/YtXUCTM.png)
+
+### Gráfica de predicción de comportamiento de la tasa de emigración.
+![](https://i.imgur.com/7aQDvtH.png)
