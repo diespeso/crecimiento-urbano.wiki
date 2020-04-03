@@ -49,7 +49,7 @@ Se aplicó regresión lineal por mínimos cuadrados, dando como resultado la rec
 
 Se aplicó regresión lineal por mínimos cuadrados, dando como resultado la recta de ajuste:
 
-![](https://i.imgur.com/WCyx9sM.jpg)
+![](https://i.imgur.com/N4vRkLz.jpg)
 
 
 ### Tabla de predicción de comportamiento de la tasa de inmigración.
