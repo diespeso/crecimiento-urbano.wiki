@@ -7,10 +7,10 @@
 
 
 ## Urban / Urbanización
-### Primera idealización
+### Primera idealización (Células solo en patches azules)
 1. Las células solo van a poder crecer dentro de las zonas urbanizadas
 2. Derivada de la regla 1, al haber una concentración elevada de células en una misma zona(patches), las zonas contiguas a esta se vuelven urbanizadas.
-### Segunda idealización
+### Segunda idealización (Células en patches azules y verdes)
 1. Si hay n numero de células en una zona urbanizada (patch azul) y aun lado hay zonas no urbanizadas (patches verdes), crea una célula en el patch de al lado y pintarlo azul.
 2. Para generar células, la probabilidad de que se genere una célula en una zona no urbanizada y esta se convierta en urbanizada y se empiece a desplegar es muy baja, pero no imposible.
 
