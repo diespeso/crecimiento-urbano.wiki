@@ -2,9 +2,12 @@
 1. En los terrenos altos, la probabilidad de crecimiento de urbanización es menor.
 
 ## Excluded / Zonas de exclusión
+
 1. Si las células intentan entrar a las zonas excluidas tanto exteriores como el mar o las mismas zonas interiores excluidas marcadas de color café sacadas de urban, serán re localizadas a otras zonas cercanas o simplemente se quedaran quietas en caso de no poder continuar.
 
+1. Exclusión exterior: Se les ordenará no salir al "mar" y no salir a la zona café fuera de urban.
 
+2. Exclusión interior: Se les ordenará no entrar a las zonas cafés de urban.
 
 ## Urban / Urbanización
 ### Primer enfoque (Células solo en patches azules)
