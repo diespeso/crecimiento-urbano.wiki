@@ -1,6 +1,3 @@
-# Reglas de crecimiento (Células)
-
-
 ##  Slope / Pendiente
 1. En los terrenos altos, la probabilidad de crecimiento de urbanización es menor.
 
