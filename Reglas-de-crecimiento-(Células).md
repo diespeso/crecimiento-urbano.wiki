@@ -1,5 +1,6 @@
 ##  Slope / Pendiente
 1. En los terrenos altos, la probabilidad de crecimiento de urbanización es menor.
+2. Si una célula se llega a acercarse a una altitud "negativa", permanecerá quieta y de ser posible cambiara de dirección.
 
 ## Excluded / Zonas de exclusión
 
@@ -20,6 +21,6 @@
 
 
 ## Transportation / Transportación
-
+Queda como trabajo a futuro.
 
 ## Hillshade / Azimuth
