@@ -8,4 +8,5 @@
     * [Hillshade / Azimuth](https://github.com/diespeso/crecimiento-urbano/wiki/Entrada-de-datos#hillshade--azimuth)
   * [Datos demográficos de partida](https://github.com/diespeso/crecimiento-urbano/wiki/Datos-demogr%C3%A1ficos-de-partida)
   * [Coeficientes de crecimiento.](https://github.com/diespeso/crecimiento-urbano/wiki/Entrada-de-datos#hillshade--azimuth)
-  * [Reglas de crecimiento (Células)](https://github.com/diespeso/crecimiento-urbano/wiki/Reglas-de-crecimiento-(C%C3%A9lulas))
+  * [Cellular Automata](https://github.com/diespeso/crecimiento-urbano/wiki/Cellular-Automata)
+    * [Reglas de implementación de SLEUTH](https://github.com/diespeso/crecimiento-urbano/wiki/Reglas-de-crecimiento-(C%C3%A9lulas))
