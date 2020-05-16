@@ -5,15 +5,15 @@ Nos basamos en [esta página](http://www.conapo.gob.mx/work/models/CONAPO/Mapa_I
 
 Los datos para la regresión lineal se tomaron desde el año 2000 hasta 2019, 20 años.
 
-Los datos que se predijieron van desde el año 2020 hasta 2050, es decir, 30 años.
+Los datos que se predijieron van desde el año 2013 hasta 2050, es decir, 30 años.
 
 # Población de partida
-Utilizamos como población de partida **1,300,000 personas**, esta información la sacamos del último censo que se hizo en 2015 ([fuente](https://www.census.gov/glossary/#term_Populationestimates))
-
-![](https://i.imgur.com/UMmbCud.png)
+Utilizamos como población de partida **1,600,000 personas**, esta información la sacamos de ([fuente](http://www.copladebc.gob.mx/publicaciones/2013/Apunte%20Poblacion%20de%20los%20municipios%20de%20Baja%20California%202010-2030.pdf))
 
 # Distribución poblacional
 La población en Tijuana es 96% urbana y 4% rural. ([fuente](http://www.copladebc.gob.mx/publicaciones/2015/Proyecciones%20de%20poblacion%20urbana%20y%20rural%20de%20las%20localidades%20de%20Baja%20California%202015-2030.pdf))
+
+![](https://i.imgur.com/UMmbCud.png)
 
 ## [Documento de hojas de cálculo](https://docs.google.com/spreadsheets/d/1-rL1PBowDFifR_8FLru0ZQLI9uXgD1bhNv-Wh_s_HU8/edit?usp=sharing)
 
